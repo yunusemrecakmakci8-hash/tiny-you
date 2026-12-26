@@ -41,4 +41,4 @@ for i,t in enumerate(TL[:12]):
 song(TL[11]+5.2,[(0,70),(.3,150),(.55,210),(.8,120),(1,66)],3.8,.15);whoosh(TL[1]+4.4,.25,1.0);boom(TL[1]+4.8,.35)
 for i in range(12):add(dry,TL[12]+.35+i*.17,mar([62,65,69,72,74,77,81,84,86,89,91,93][i]),.12,-.4+i*.07)
 boom(TL[12]+3.2,.5)
-rest=s[s.index("n=int(3.2*R)"):].replace("'a.wav'","'/tmp/claude-0/s/014585630089/scratchpad/vid/dino.wav'");exec(rest)
+rest=s[s.index("n=int(3.2*R)"):].replace("'a.wav'","'/tmp/dino.wav'");exec(rest)
