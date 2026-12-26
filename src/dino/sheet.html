@@ -1,0 +1,4 @@
+<canvas id=c width=2000 height=1980></canvas><script src=lib.js></script><script src=dinos.js></script><script>
+C=c.getContext('2d');C.fillStyle='#d9a066';C.fillRect(0,0,2000,1980);
+Object.keys(A).forEach((k,i)=>{const S=k=='man'?380:600,x=30+(i%3)*665,y=370+(i/3|0)*398;C.fillStyle='#6b4a30';C.fillRect(x-20,y,640,10);C.save();C.translate(x+(k=='man'?200:S),y);C.scale(-S,S*-1);A[k](1.3);C.restore()});
+</script>
