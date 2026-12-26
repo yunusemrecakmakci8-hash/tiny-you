@@ -7,7 +7,7 @@ Dikey (1080x1920), 25-40 saniye, konuşmasız, İngilizce yazılı boy karşıla
 |---|---|---|
 | 26 Aralık | Dinozorlar | yayında (001) |
 | 27 Aralık | Deniz devleri | hazır (002) |
-| 28 Aralık | Güneş ne kadar büyük? Ay'dan en büyük yıldızlara | |
+| 28 Aralık | Güneş ne kadar büyük? Ay'dan en büyük yıldızlara | hazır (003) |
 | 29 Aralık | Megalodon ve günümüz köpekbalıkları | |
 | 30 Aralık | En yüksek binalar | |
 | 31 Aralık | Roketler | |
@@ -34,3 +34,14 @@ Dikey (1080x1920), 25-40 saniye, konuşmasız, İngilizce yazılı boy karşıla
 Örnek: `src/deniz` ve `src/dino`. Klasör içinde `SC=short.html OUT=/tmp node r.js still 1 5 9` deneme karesi, `SC=short.html OUT=/tmp node r.js seg 0 4` (0-3, paralel) video parçası, `python3 audio_s.py` ses üretir. Parçalar ffmpeg concat ile birleştirilir (`loudnorm I=-14 TP=-1.5`, faststart), `videos/NNN-konu.mp4` olarak kaydedilir. Yükleme, commit numaralı raw.githubusercontent.com bağlantısından yapılır.
 
 ## Kaynaklar
+
+### 003 Güneş ve yıldızlar
+- Ay 3.475 km, Dünya 12.756 km, Jüpiter 142.984 km: https://nssdc.gsfc.nasa.gov/planetary/factsheet/index.html
+- Güneş 109 Dünya genişliğinde: https://coolcosmos.ipac.caltech.edu/ask/5-How-large-is-the-Sun-compared-to-Earth
+- Aldebaran ~45 Güneş yarıçapı: https://arxiv.org/abs/astro-ph/0502181 (44), Wikipedia (45,1)
+- Betelgeuse 764 Güneş yarıçapı (belirsizlik +116/-62): https://arxiv.org/abs/2006.09837
+- WOH G64 ~1.500: https://www.sciencenews.org/article/first-close-image-star-beyond-galaxy (ESO ~2.000 der, düşük değer kullanıldı)
+- Sirius A 1,71: Wikipedia listesi. UY Scuti boyu tartışmalı olduğu için alınmadı.
+- Yayın başlığı: How Big Is the Sun? ☀️ Watch What Happens Next #shorts
+- Açıklama: From the Moon to one of the biggest stars known. Star sizes are estimates. Feeling tiny yet?
+- Etiketler: space, sun, size comparison, planets, stars, betelgeuse, jupiter, earth, universe, astronomy, shorts
