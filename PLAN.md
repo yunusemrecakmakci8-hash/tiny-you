@@ -8,7 +8,7 @@ Dikey (1080x1920), 25-40 saniye, konuşmasız, İngilizce yazılı boy karşıla
 | 26 Aralık | Dinozorlar | yayında (001) |
 | 27 Aralık | Deniz devleri | yayında (002) |
 | 28 Aralık | Güneş ne kadar büyük? Ay'dan en büyük yıldızlara | hazır (003) |
-| 29 Aralık | Megalodon ve günümüz köpekbalıkları | |
+| 29 Aralık | Megalodon ve günümüz köpekbalıkları | hazır (004) |
 | 30 Aralık | En yüksek binalar | |
 | 31 Aralık | Roketler | |
 | 1 Ocak | Okyanus ne kadar derin? (aşağı inen kamera) | |
@@ -45,3 +45,14 @@ Dikey (1080x1920), 25-40 saniye, konuşmasız, İngilizce yazılı boy karşıla
 - Yayın başlığı: How Big Is the Sun? ☀️ Watch What Happens Next #shorts
 - Açıklama: From the Moon to one of the biggest stars known. Star sizes are estimates. Feeling tiny yet?
 - Etiketler: space, sun, size comparison, planets, stars, betelgeuse, jupiter, earth, universe, astronomy, shorts
+
+### 004 Megalodon
+- Megalodon en çok ~24,3 m (kanıtla savunulabilir en yüksek tahmin, tipik boy değil): https://www.depaul.edu/news/megalodon-study-2025
+- Cüce fener köpekbalığı 20 cm: https://www.fishbase.se/summary/50209 ; elden küçük: https://ocean.si.edu/ocean-life/sharks-rays/dwarf-lantern-shark
+- Grönland köpekbalığı 502 cm örnek, en az 272 yıl ömür: https://pubmed.ncbi.nlm.nih.gov/27516602/
+- Kaplan köpekbalığı 5,5 m ve plaka: https://marinesanctuary.org/blog/sea-wonder-tiger-shark/ , https://oceanconservancy.org/wildlife-factsheet/tiger-shark
+- Büyük çekiç başlı 6,1 m: https://www.flmnh.ufl.edu/fish/Education/sharkkey/greathammerhead.html
+- Büyük camgöz 12,27 m, balina köpekbalığı 18,8 m: https://peerj.com/articles/715/
+- Yayın başlığı: How Big Was Megalodon? 🦈 Don't Blink at the End #shorts
+- Açıklama: From a shark smaller than your hand to the biggest shark that ever lived. Lengths are near the maximum reported. Megalodon is an estimate from fossils.
+- Etiketler: megalodon, shark, size comparison, great white shark, whale shark, hammerhead, greenland shark, ocean, prehistoric, animation, shorts
