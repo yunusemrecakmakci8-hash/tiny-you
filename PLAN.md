@@ -7,7 +7,7 @@ Dikey (1080x1920), 25-40 saniye, konuşmasız, İngilizce yazılı boy karşıla
 |---|---|---|
 | 26 Aralık | Dinozorlar | yayında (001) |
 | 27 Aralık | Deniz devleri | yayında (002) |
-| 28 Aralık | Güneş ne kadar büyük? Ay'dan en büyük yıldızlara | hazır (003) |
+| 28 Aralık | Güneş ne kadar büyük? Ay'dan en büyük yıldızlara | yayında (003) |
 | 29 Aralık | Megalodon ve günümüz köpekbalıkları | hazır (004) |
 | 30 Aralık | En yüksek binalar | |
 | 31 Aralık | Roketler | |
