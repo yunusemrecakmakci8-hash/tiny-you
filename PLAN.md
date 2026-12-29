@@ -8,8 +8,8 @@ Dikey (1080x1920), 25-40 saniye, konuşmasız, İngilizce yazılı boy karşıla
 | 26 Aralık | Dinozorlar | yayında (001) |
 | 27 Aralık | Deniz devleri | yayında (002) |
 | 28 Aralık | Güneş ne kadar büyük? Ay'dan en büyük yıldızlara | yayında (003) |
-| 29 Aralık | Megalodon ve günümüz köpekbalıkları | hazır (004) |
-| 30 Aralık | En yüksek binalar | |
+| 29 Aralık | Megalodon ve günümüz köpekbalıkları | yayında (004) |
+| 30 Aralık | En yüksek binalar | hazır (005) |
 | 31 Aralık | Roketler | |
 | 1 Ocak | Okyanus ne kadar derin? (aşağı inen kamera) | |
 | 2 Ocak | Nesli tükenen dev memeliler | |
@@ -56,3 +56,16 @@ Dikey (1080x1920), 25-40 saniye, konuşmasız, İngilizce yazılı boy karşıla
 - Yayın başlığı: How Big Was Megalodon? 🦈 Don't Blink at the End #shorts
 - Açıklama: From a shark smaller than your hand to the biggest shark that ever lived. Lengths are near the maximum reported. Megalodon is an estimate from fossils.
 - Etiketler: megalodon, shark, size comparison, great white shark, whale shark, hammerhead, greenland shark, ocean, prehistoric, animation, shorts
+
+### 005 En yüksek binalar
+- Özgürlük Heykeli 92,99 m (yerden meşale ucuna): https://www.nps.gov/stli/historyculture/statue-statistics.htm
+- Büyük Piramit özgün 146,6 m, 3.800 yıl en yüksek yapı: https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza
+- Eyfel 330 m, yazın uzuyor: https://www.toureiffel.paris/en/news/history-and-culture/why-does-eiffel-tower-change-size
+- Empire State 381 m, 410 gün: https://www.history.com/articles/10-surprising-facts-about-the-empire-state-building
+- Shanghai Tower 632 m: https://gensler.com/projects/shanghai-tower ; 120 derece: https://www.thorntontomasetti.com/project/shanghai-tower
+- Merdeka 118 678,9 m, ikinci: https://www.skyscrapercenter.com/118-tallest
+- Burj Khalifa 828 m (CTBUH verisi): https://en.wikipedia.org/wiki/List_of_tallest_buildings
+- Jeddah Tower inşaatta, 1.000 m hedef, 2028: https://www.arabianbusiness.com/real-estate/jeddah-tower-tallest-by-2028 (çizimde ~480 m, Kasım 2026)
+- Yayın başlığı: How Tall Is Burj Khalifa? 🏙️ Then We Fall Off #shorts
+- Açıklama: From the Statue of Liberty to a tower planned to reach 1,000 m. Jeddah Tower is still under construction, so its height is the goal, not the current height.
+- Etiketler: burj khalifa, tallest building, size comparison, skyscraper, jeddah tower, eiffel tower, empire state building, great pyramid, merdeka 118, animation, shorts
