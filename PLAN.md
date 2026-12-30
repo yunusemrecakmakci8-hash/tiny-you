@@ -9,8 +9,8 @@ Dikey (1080x1920), 25-40 saniye, konuşmasız, İngilizce yazılı boy karşıla
 | 27 Aralık | Deniz devleri | yayında (002) |
 | 28 Aralık | Güneş ne kadar büyük? Ay'dan en büyük yıldızlara | yayında (003) |
 | 29 Aralık | Megalodon ve günümüz köpekbalıkları | yayında (004) |
-| 30 Aralık | En yüksek binalar | hazır (005) |
-| 31 Aralık | Roketler | |
+| 30 Aralık | En yüksek binalar | yayında (005) |
+| 31 Aralık | Roketler | hazır (006) |
 | 1 Ocak | Okyanus ne kadar derin? (aşağı inen kamera) | |
 | 2 Ocak | Nesli tükenen dev memeliler | |
 | 3 Ocak | Yılanlar ve Titanoboa | |
@@ -69,3 +69,18 @@ Dikey (1080x1920), 25-40 saniye, konuşmasız, İngilizce yazılı boy karşıla
 - Yayın başlığı: How Tall Is Burj Khalifa? 🏙️ Then We Fall Off #shorts
 - Açıklama: From the Statue of Liberty to a tower planned to reach 1,000 m. Jeddah Tower is still under construction, so its height is the goal, not the current height.
 - Etiketler: burj khalifa, tallest building, size comparison, skyscraper, jeddah tower, eiffel tower, empire state building, great pyramid, merdeka 118, animation, shorts
+
+### 006 Roketler
+- V-2 14 m, uzaya ulaşan ilk roket: https://en.wikipedia.org/wiki/V-2_rocket ; 46 ft: https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195894/v-2-rocket/
+- Electron 18 m, 3B baskı motorlar: https://rocketlabcorp.com/launch/electron/
+- Soyuz ~46 m (sürüme göre 43-51 m), en çok fırlatılan aile: https://en.wikipedia.org/wiki/Soyuz_(rocket_family)
+- Uzay Mekiği 56 m: https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/Space_Shuttle/Shuttle_technical_facts ; 135 görev: https://www.nasa.gov/reference/the-space-shuttle
+- Falcon 9 70 m: https://www.spacex.com/vehicles/falcon-9/
+- SLS 98 m: https://www.nasa.gov/exploration/systems/sls/fs/sls.html ; Artemis II, Nisan 2026: https://www.cbsnews.com/live-updates/artemis-ii-splashdown-return/
+- Saturn V 363 ft = 110,6 m: https://www.collectspace.com/news/news-031722a-artemis-first-space-launch-system-sls-rollout.html
+- Starship V3 124 m: https://www.scientificamerican.com/article/spacex-launches-starship-v3-the-worlds-most-powerful-and-tallest-rocket-ever/ ; güçlendirici 72,3 m: https://en.wikipedia.org/wiki/SpaceX_Super_Heavy
+- V3 güçlendirici yakalama, 21 Aralık 2026: https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/
+- Vostok boyu kaynaklarda çelişkili (30,8 / 38,4 m), kullanılmadı.
+- Yayın başlığı: How Big Is Starship? 🚀 Wait for the Catch #shorts
+- Açıklama: From the first rocket in space to the tallest one ever built. Then the tower catches the booster in mid-air. Animation, not real footage. Soyuz height varies by version.
+- Etiketler: starship, rocket, size comparison, saturn v, falcon 9, space shuttle, sls, soyuz, space, animation, shorts
