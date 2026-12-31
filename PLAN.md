@@ -10,11 +10,11 @@ Dikey (1080x1920), 25-40 saniye, konuşmasız, İngilizce yazılı boy karşıla
 | 28 Aralık | Güneş ne kadar büyük? Ay'dan en büyük yıldızlara | yayında (003) |
 | 29 Aralık | Megalodon ve günümüz köpekbalıkları | yayında (004) |
 | 30 Aralık | En yüksek binalar | yayında (005) |
-| 31 Aralık | Roketler | hazır (006) |
-| 1 Ocak | Okyanus ne kadar derin? (aşağı inen kamera) | |
-| 2 Ocak | Nesli tükenen dev memeliler | |
-| 3 Ocak | Yılanlar ve Titanoboa | |
-| 4 Ocak | Gemiler: Titanic ve bugünküler | |
+| 31 Aralık | YENİ KONSEPT A: T. rex'ten kaçabilir misin? | hazır (007) |
+| 1 Ocak | YENİ KONSEPT B: Okyanusun en derinine düşersen ne olur? (YOU başrolde, tek hikâye, ~20 sn) | |
+| 2 Ocak | YENİ KONSEPT C: Hangisi daha ağır? (3 sn geri sayımlı tahmin oyunu, ~20 sn) | |
+| 3 Ocak | Roketler (eski format, karşılaştırma için) | hazır (006) |
+| 4 Ocak | A, B, C ve eski formatı karşılaştır; kazanan formattan yeni bölüm | |
 | 5 Ocak | Uçan devler: kuşlar ve Quetzalcoatlus | |
 | 6 Ocak | Uçaklar | |
 | 7 Ocak | Ağaçlar | |
@@ -84,3 +84,21 @@ Dikey (1080x1920), 25-40 saniye, konuşmasız, İngilizce yazılı boy karşıla
 - Yayın başlığı: How Big Is Starship? 🚀 Wait for the Catch #shorts
 - Açıklama: From the first rocket in space to the tallest one ever built. Then the tower catches the booster in mid-air. Animation, not real footage. Soyuz height varies by version.
 - Etiketler: starship, rocket, size comparison, saturn v, falcon 9, space shuttle, sls, soyuz, space, animation, shorts
+
+## Format denemesi (31 Aralık 2026, kullanıcı isteği: izlenme ve abone artsın, farklı konseptler)
+- Eski formatın verisi: her video ilk gün ~1.200-1.800 izlenip duruyor; ilk gün ortalama izleme yüzdesi 86 (dinozor), 75 (balina), 67 (Güneş).
+- Yeni video kuralları: en çok ~20 sn, ilk karede tehlike/soru, izleyici her 2 sn'de tahmin yapsın, cevap sonda, son kare ilk kareye bağlansın, YOU her videoda başrol.
+- Karşılaştırma ölçüsü: ilk 24 saat izlenme, ortalama izleme yüzdesi, kazanılan abone, yorum. 5-10 Ocak takvimi kazanan formata göre yeniden yazılır; eski 2-10 Ocak konuları yedek.
+
+### 007 T. rex'ten kaçabilir misin?
+- YOU ~20 km/h: sıradan yetişkinin kısa depar hızı 19-24 km/h https://www.discoverwildlife.com/animal-facts/reptiles/humans-outrun-crocodiles
+- Tavuk ~14 km/h (9 mph, hakemli ölçüm bulunamadı): https://animalfunfacts.net/chickens/164-chicken.html
+- Timsah (tatlı su) 17 km/h: https://guinnessworldrecords.com/world-records/93335-fastest-crocodile-on-land
+- Kara mamba 16-19 km/h: https://www.guinnessworldrecords.com/world-records/70269-fastest-land-snake
+- Fil 24 km/h (kayıtlı; başka kaynaklar daha yüksek): https://www.wikipedia.org/wiki/List_of_heaviest_land_mammals
+- Boz ayı 56 km/h: https://home.nps.gov/articles/denali-bear-management.htm
+- Çita ~104 km/h (103,5; Sharp 1965): https://www.nationalgeographic.com/news/2013/6/130612-cheetah-speed-hunting-big-cats-animal-science/
+- T. rex ~19 km/h (12 mph, 2017 modeli; başka tahminler 18-54 km/h): https://nationalgeographic.com/science/article/tyrannosaur-trex-running-speed
+- Yayın başlığı: Can You Outrun a T. Rex? 🦖 #shorts
+- Açıklama: 7 animals. 1 you. Which ones could you escape? Tell me your score. Short sprint speeds, approximate. T. rex speed is a 2017 model estimate, and other studies say faster.
+- Etiketler: t rex, can you outrun, animal speed, dinosaur, cheetah, grizzly bear, crocodile, black mamba, elephant, animation, shorts
