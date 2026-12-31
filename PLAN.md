@@ -11,11 +11,11 @@ Dikey (1080x1920), 25-40 saniye, konuşmasız, İngilizce yazılı boy karşıla
 | 29 Aralık | Megalodon ve günümüz köpekbalıkları | yayında (004) |
 | 30 Aralık | En yüksek binalar | yayında (005) |
 | 31 Aralık | YENİ KONSEPT A: T. rex'ten kaçabilir misin? | hazır (007) |
-| 1 Ocak | YENİ KONSEPT B: Okyanusun en derinine düşersen ne olur? (YOU başrolde, tek hikâye, ~20 sn) | |
-| 2 Ocak | YENİ KONSEPT C: Hangisi daha ağır? (3 sn geri sayımlı tahmin oyunu, ~20 sn) | |
-| 3 Ocak | Roketler (eski format, karşılaştırma için) | hazır (006) |
-| 4 Ocak | A, B, C ve eski formatı karşılaştır; kazanan formattan yeni bölüm | |
-| 5 Ocak | Uçan devler: kuşlar ve Quetzalcoatlus | |
+| 1 Ocak | KONSEPT B: Okyanusun en derinine düşersen ne olur? (sesli anlatım, YOU başrolde, 20-30 sn) | |
+| 2 Ocak | KONSEPT D: Tarihin en kısa savaşı, 38 dakika (sesli tarih hikâyesi, 25-30 sn) | |
+| 3 Ocak | KONSEPT C: Hangisi daha ağır? (geri sayımlı tahmin oyunu, ~20 sn) | |
+| 4 Ocak | Roketler (eski format, karşılaştırma için) | hazır (006) |
+| 5 Ocak | A, B, C, D ve eski formatı karşılaştır; kazanan formattan yeni bölüm (Uçan devler yedek) | |
 | 6 Ocak | Uçaklar | |
 | 7 Ocak | Ağaçlar | |
 | 8 Ocak | Tarih öncesi dev böcekler | |
@@ -102,3 +102,11 @@ Dikey (1080x1920), 25-40 saniye, konuşmasız, İngilizce yazılı boy karşıla
 - Yayın başlığı: Can You Outrun a T. Rex? 🦖 #shorts
 - Açıklama: 7 animals. 1 you. Which ones could you escape? Tell me your score. Short sprint speeds, approximate. T. rex speed is a 2017 model estimate, and other studies say faster.
 - Etiketler: t rex, can you outrun, animal speed, dinosaur, cheetah, grizzly bear, crocodile, black mamba, elephant, animation, shorts
+
+### Konsept B ve D için notlar (31 Aralık 2026 araştırması)
+- Örnekler: Zack D. Films (3B, merak, anlatıcılı; Short başına ortalama ~5 milyon izlenme) https://vidiq.com/youtube-stats/channel/@zackdfilms/ ; The Art of War (savaş/tarih, 3B, günde 2 Short; en iyi videosu 85,9 milyon) https://www.themeasure.net/the-art-of-wars-shorts-charge-toward-history-channels-audience-youtube/
+- Bunlardan yalnız yapı dersi alınır (ilk cümlede şaşırtıcı iddia, tek olay, sonda cevap); senaryo, çizim, başlık kopyalanmaz.
+- Anlatıcı: Kokoro-82M (Apache 2.0), kokoro-onnx; model dosyaları github.com/thewh1teagle/kokoro-onnx/releases model-files-v1.0. Gerçek kişi sesi taklit edilmez.
+- Savaş kuralları: kan, ceset, can kaybıyla eğlenme yok; güncel çatışma, propaganda ve gerçek kişiyi aşağılama yok; belirsiz sayı aralıkla yazılır.
+- Tekrarlayan şablon içerik para kazanma dışı: https://techcrunch.com/2026/07/20/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos/
+- 38 dakika savaşı: 27 Ağustos 1896, ateş 09.02, süre 38-45 dk, neden: Sultan Hamad'ın ölümü sonrası taht: https://www.historytoday.com/archive/months-past/anglo-zanzibar-war , https://www.atlasobscura.com/articles/worlds-shortest-war (üretimden önce ayrıntılar yeniden doğrulanacak)
