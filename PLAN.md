@@ -10,8 +10,8 @@ Dikey (1080x1920), 25-40 saniye, konuşmasız, İngilizce yazılı boy karşıla
 | 28 Aralık | Güneş ne kadar büyük? Ay'dan en büyük yıldızlara | yayında (003) |
 | 29 Aralık | Megalodon ve günümüz köpekbalıkları | yayında (004) |
 | 30 Aralık | En yüksek binalar | yayında (005) |
-| 31 Aralık | YENİ KONSEPT A: T. rex'ten kaçabilir misin? | hazır (007) |
-| 1 Ocak | KONSEPT B: Okyanusun en derinine düşersen ne olur? (sesli anlatım, YOU başrolde, 20-30 sn) | |
+| 31 Aralık | YENİ KONSEPT A: T. rex'ten kaçabilir misin? | yayında (007, 4a1cFn98BO8) |
+| 1 Ocak | KONSEPT B: Okyanusun en derinine düşersen ne olur? (sesli anlatım, YOU başrolde, 20-30 sn) | hazır (008) |
 | 2 Ocak | KONSEPT D: Tarihin en kısa savaşı, 38 dakika (sesli tarih hikâyesi, 25-30 sn) | |
 | 3 Ocak | KONSEPT C: Hangisi daha ağır? (geri sayımlı tahmin oyunu, ~20 sn) | |
 | 4 Ocak | Roketler (eski format, karşılaştırma için) | hazır (006) |
@@ -102,6 +102,18 @@ Dikey (1080x1920), 25-40 saniye, konuşmasız, İngilizce yazılı boy karşıla
 - Yayın başlığı: Can You Outrun a T. Rex? 🦖 #shorts
 - Açıklama: 7 animals. 1 you. Which ones could you escape? Tell me your score. Short sprint speeds, approximate. T. rex speed is a 2017 model estimate, and other studies say faster.
 - Etiketler: t rex, can you outrun, animal speed, dinosaur, cheetah, grizzly bear, crocodile, black mamba, elephant, animation, shorts
+
+### 008 Okyanusun en derinine düşersen ne olur?
+- Dosya: videos/008-deepest.mp4 (30 sn). Üretim: src/derin içinde voice.py, audio_s.py, build.sh.
+- En derin nokta 10.935 m, basınç yüzeyin 1.000 katından fazla: https://www.livescience.com/how-deep-is-the-mariana-trench , https://www.Wikipedia.com/wiki/Challenger_Deep
+- Işık bölgeleri 200 m ve 1.000 m: https://oceanservice.noaa.gov/facts/light_travel.html
+- Batma: akciğerler sıkışır, serbest dalışta nötr nokta genelde 10-12 m: https://www.divessi.com/en/blog/how-to-master-freediving-buoyancy-10370.html , https://www.frontiersin.org/articles/10.3389/fphys.2021.639377/full
+- Titanic ~3.800 m: https://oceanexplorer.noaa.gov/?p=13754
+- Filme alınan en derin balık 8.336 m (salyangoz balığı): https://nhm.ac.uk/discover/news/2023/april/deepest-ever-fish-filmed-depth-8336-metres.html
+- Plastik poşet, Mariana Çukuru, 1998 (yaklaşık 10.898 m): https://www.nippon.com/en/currents/d00418/ , https://www.whoi.edu/ocean-learning-hub/ocean-facts/how-deep-do-marine-plastics-go/
+- Yayın başlığı: You Fell Into the Deepest Place on Earth 🌊 #shorts
+- Açıklama: Almost 11 km down. Someone's trash got there first. Depths are approximate. The plastic bag was seen in the Mariana Trench in 1998, at about 10,898 m. What would you want to see down there?
+- Etiketler: mariana trench, challenger deep, deepest place on earth, deep sea, ocean, titanic depth, anglerfish, snailfish, what if, animation, shorts
 
 ### Konsept B ve D için notlar (31 Aralık 2026 araştırması)
 - Örnekler: Zack D. Films (3B, merak, anlatıcılı; Short başına ortalama ~5 milyon izlenme) https://vidiq.com/youtube-stats/channel/@zackdfilms/ ; The Art of War (savaş/tarih, 3B, günde 2 Short; en iyi videosu 85,9 milyon) https://www.themeasure.net/the-art-of-wars-shorts-charge-toward-history-channels-audience-youtube/
