@@ -106,6 +106,7 @@ Dikey (1080x1920), 25-40 saniye, konuşmasız, İngilizce yazılı boy karşıla
 ### Konsept B ve D için notlar (31 Aralık 2026 araştırması)
 - Örnekler: Zack D. Films (3B, merak, anlatıcılı; Short başına ortalama ~5 milyon izlenme) https://vidiq.com/youtube-stats/channel/@zackdfilms/ ; The Art of War (savaş/tarih, 3B, günde 2 Short; en iyi videosu 85,9 milyon) https://www.themeasure.net/the-art-of-wars-shorts-charge-toward-history-channels-audience-youtube/
 - Bunlardan yalnız yapı dersi alınır (ilk cümlede şaşırtıcı iddia, tek olay, sonda cevap); senaryo, çizim, başlık kopyalanmaz.
+- Seçilen ses (kullanıcı onayı, 31 Aralık): am_michael, hız 1.12, en-us. Ekranda büyük İngilizce altyazı da olsun; izleyicinin çoğu ana dili İngilizce olmayan ülkelerden.
 - Anlatıcı: Kokoro-82M (Apache 2.0), kokoro-onnx; model dosyaları github.com/thewh1teagle/kokoro-onnx/releases model-files-v1.0. Gerçek kişi sesi taklit edilmez.
 - Savaş kuralları: kan, ceset, can kaybıyla eğlenme yok; güncel çatışma, propaganda ve gerçek kişiyi aşağılama yok; belirsiz sayı aralıkla yazılır.
 - Tekrarlayan şablon içerik para kazanma dışı: https://techcrunch.com/2026/07/20/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos/
