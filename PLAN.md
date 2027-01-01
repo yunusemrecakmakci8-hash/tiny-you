@@ -11,8 +11,8 @@ Dikey (1080x1920), 25-40 saniye, konuşmasız, İngilizce yazılı boy karşıla
 | 29 Aralık | Megalodon ve günümüz köpekbalıkları | yayında (004) |
 | 30 Aralık | En yüksek binalar | yayında (005) |
 | 31 Aralık | YENİ KONSEPT A: T. rex'ten kaçabilir misin? | yayında (007, 4a1cFn98BO8) |
-| 1 Ocak | KONSEPT B: Okyanusun en derinine düşersen ne olur? (sesli anlatım, YOU başrolde, 20-30 sn) | hazır (008) |
-| 2 Ocak | KONSEPT D: Tarihin en kısa savaşı, 38 dakika (sesli tarih hikâyesi, 25-30 sn) | |
+| 1 Ocak | KONSEPT B: Okyanusun en derinine düşersen ne olur? (sesli anlatım, YOU başrolde, 20-30 sn) | yayında (008, bRgWcYs-Y8w) |
+| 2 Ocak | KONSEPT D: Tarihin en kısa savaşı, 38 dakika (sesli tarih hikâyesi, 25-30 sn) | hazır (009) |
 | 3 Ocak | KONSEPT C: Hangisi daha ağır? (geri sayımlı tahmin oyunu, ~20 sn) | |
 | 4 Ocak | Roketler (eski format, karşılaştırma için) | hazır (006) |
 | 5 Ocak | A, B, C, D ve eski formatı karşılaştır; kazanan formattan yeni bölüm (Uçan devler yedek) | |
@@ -114,6 +114,17 @@ Dikey (1080x1920), 25-40 saniye, konuşmasız, İngilizce yazılı boy karşıla
 - Yayın başlığı: You Fell Into the Deepest Place on Earth 🌊 #shorts
 - Açıklama: Almost 11 km down. Someone's trash got there first. Depths are approximate. The plastic bag was seen in the Mariana Trench in 1998, at about 10,898 m. What would you want to see down there?
 - Etiketler: mariana trench, challenger deep, deepest place on earth, deep sea, ocean, titanic depth, anglerfish, snailfish, what if, animation, shorts
+
+### 009 Tarihin en kısa savaşı
+- Dosya: videos/009-shortest-war.mp4 (28 sn). Üretim: src/savas içinde voice.py, audio_s.py, build.sh.
+- Süre 38-45 dk (videoda "about 38"); Guinness 45 dk sayar: https://guinnessworldrecords.com/world-records/65353-shortest-war , https://www.atlasobscura.com/articles/worlds-shortest-war
+- 09.00 son süre, 09.02 ateş, 09.40 bitiş: https://en.wikipedia.org/wiki/Anglo-Zanzibar_War , https://www.historytoday.com/archive/months-past/anglo-zanzibar-war
+- Kraliyet yatı Glasgow ateş açtı ve battı: https://en.wikipedia.org/wiki/HHS_Glasgow
+- Halid'in Alman konsolosluğuna sığınması (saati kaynaklarda farklı, anlatımda saat verilmedi) ve yaklaşık 500 ölü/yaralı: https://www.sahistory.org.za/article/anglo-zanzibar-war-1896
+- Yayın başlığı: The Shortest War in History Lasted 38 Minutes ⏱️ #shorts
+- Açıklama: Zanzibar, 27 August 1896. Fighting began at about 9:02 and was over by about 9:40. Sources put the war at 38 to 45 minutes. Around 500 people were killed or wounded. Did you know about this war?
+- Etiketler: shortest war in history, anglo zanzibar war, zanzibar, 1896, history, 38 minutes, british empire, history facts, animation, shorts
+- Ölçüm: 007 (T. rex) ilk 24 saatte 1.843 izlenme, 3 beğeni, abone artışı yok.
 
 ### Konsept B ve D için notlar (31 Aralık 2026 araştırması)
 - Örnekler: Zack D. Films (3B, merak, anlatıcılı; Short başına ortalama ~5 milyon izlenme) https://vidiq.com/youtube-stats/channel/@zackdfilms/ ; The Art of War (savaş/tarih, 3B, günde 2 Short; en iyi videosu 85,9 milyon) https://www.themeasure.net/the-art-of-wars-shorts-charge-toward-history-channels-audience-youtube/
